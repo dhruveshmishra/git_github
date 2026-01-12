@@ -7,5 +7,3 @@ alert("The sum of a and b is: " + c);
 let d=c*2;
 console.log(d);
 alert("The double of the sum is: " + d);
-let e=d/5;
-console.log(e);
