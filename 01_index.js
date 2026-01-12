@@ -9,3 +9,4 @@ console.log(d);
 alert("The double of the sum is: " + d);
 let e=d/5;
 console.log(e);
+console.log(d);
